@@ -36,6 +36,6 @@ Community-driven "Repair Cafes" play a vital role in reducing e-waste and advanc
 * **Nuance:** Comparatively, the average product failure rate due to design is 1.37%. This items are designed in such a way that they are difficult to open, which makes then difficult to repair. 
 
   ## **Reccomendations**
-  **Revamp the Knowledge Base:** Encourage volunteers to use repair guides. Additionally, repair guides should be out of hidden submenus and onto easy-to-find landing pages.
+1. **Revamp the Knowledge Base:** Encourage volunteers to use repair guides. Additionally, repair guides should be out of hidden submenus and onto easy-to-find landing pages.
 2. **Optimize Resource Allocation:**  Highly complex electrical items with poor designs should have limited time allotments to protect finite volunteer hours and parts reserves.
 3. **Decentralized Parts Distribution:** Organizers in highly populated regions should create cross-province shipping alliances to distribute spare parts into rural parts-deserts.
